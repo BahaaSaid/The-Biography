@@ -1,0 +1,263 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+   
+}
+button{
+    border: 0;
+    padding: 10px;
+     width: 70px;
+      align-items: center;
+     gap: 15px;
+    border-radius: 25%;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+svg{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    width: 50px;
+    justify-content: left;
+}
+img{
+    max-width: 100%;
+    object-fit: cover;
+}
+.hh{
+     background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url("/img/OIP.jpeg");
+       background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+}
+#MainHeader .container{
+    display: flex;
+    padding: 20px 80px;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+nav {
+    display: flex;
+    padding: 20px 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+      list-style-type: none;
+      display: flex;
+      gap: 30px;
+    }
+nav ul li{
+        display: inline-block;
+        padding: 0;
+        margin-right: 15px;
+        color: #fff;
+    }
+nav ul li a{
+        font-size: 16px;
+         color: #fff;
+    }
+#hero {
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#hero .container{
+    padding: 100px 80px; 
+    display: flex;
+    align-items: center;
+}
+#hero .container div{
+    width: calc(100% /2);
+}
+#hero .container .ldiv h2{
+    font-size: 60px;
+}
+#hero .container img{
+    opacity: 0.8;
+}
+.fol{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.fol a{
+    font-size: 20px;
+    color: #1abc9c;
+}
+.gg{
+    width: 100px;
+}
+#daa .container{
+    padding: 100px 80px; 
+    display: flex;
+    align-items: center;
+}
+#daa .container div{
+    width: calc(100% /2);
+}
+.gr{
+    display: grid;
+    grid-template-columns: 36px 250px 36px 250px;
+    gap: 13px;
+}
+
+#work .container{
+    padding: 100px 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    text-align: center;
+    background-color: rgb(236, 236, 236);
+}
+#work .container h2{
+    width: 100%;
+    margin-bottom:40px;
+}
+#work .container .f{
+          padding: 10px;
+           text-align: left;
+            width: 45%;
+           background-color: #fff;          
+}
+.k{
+    width: 10%;
+}
+#skil .container{
+    padding: 100px 80px; 
+    display: flex;
+    align-items: center;   
+}
+#skil .container > div{
+    width: 50%;
+}
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill-name{
+  margin-bottom:5px;
+  font-weight:bold;
+}
+
+.bar {
+  width:100%;
+  max-width: 500px;
+  background:#e0e0e0;
+  height:6px;
+  border-radius:5px;
+}
+
+.bar-fill{
+  height:6px;
+  background:#1abc9c;
+  border-radius:5px;
+}
+
+.uiux { 
+    width:90%;
+ }
+.ideas { 
+    width:95%;
+ }
+.responsive {
+     width:85%; 
+    }
+#endd .container{
+    padding: 100px 80px;
+    display: flex;
+}
+#endd .container div{
+    width: calc(100% /4);
+    text-align: center;
+}
+#swork .container{
+    background-color: rgb(236, 236, 236);
+    text-align: center;
+    
+}
+#swork .container .work-imgs{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 10px;
+    justify-content: center;
+}
+.work-imgs:hover img{
+    transition-duration: 2s;
+    transition-delay: 1s;
+    transition-property: all;
+    transition-timing-function: ease-in-out;
+    margin: 10px;
+    padding: 20px;
+    transform: scale(1.1);
+}
+.ff{
+    margin-top: 10px;
+}
+.ff .container{
+     
+      padding: 30px 80px; 
+      background-color: rgb(0, 21, 16); 
+      color: white;
+      text-align: center; 
+      height: 200px;
+}
+.ff .container div{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 10px;
+   
+}
+.ff .container svg{
+   width: 30px;
+   height: 20px;   
+}
+.foot .container{
+    display: flex;
+    background-color: rgb(12, 20, 0); 
+    color: #fff;
+}
+.foot .container .ll{
+    padding-right: 650px;
+}
+.foot .container .kk{
+    padding-right: 20px;
+}
+.re{
+    background-color: #fff;
+   color: #000;
+
+   border-radius: 35%;
+
+}
+.con{
+    min-height: 100%;
+    color: rgb(0, 0, 0);
+}
